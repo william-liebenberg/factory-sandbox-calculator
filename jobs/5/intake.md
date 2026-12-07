@@ -1,11 +1,16 @@
-NEEDS-INFO
+ACCEPT
+Risk: low
+Surfaces: none
+Slug: add-percent-function
 
 ## Summary
 
-Thanks for the issue. "Better" is too open for the factory to build a focused change. Could you answer these?
+Add an exported `percent(part, whole)` function to `src/calculator.js` that returns what percent `part` is of `whole` (`part / whole * 100`), rounded like the other operations.
 
-1. What should change: a new operation (for example square root, power, percent), the look of the page, keyboard support, or something else?
-2. Is something wrong today, such as a bug or confusing behavior? If so, what do you do and what do you see?
-3. What would tell you it is done: a concrete example, such as "pressing 5 then √ shows 2.236"?
+- `percent(25, 200)` returns `12.5`.
+- `percent(1, 0)` throws a `RangeError` with a clear message, the same way `divide` does, instead of returning `Infinity`.
+- Tests are added in `test/calculator.test.js`.
 
-<!-- factory-record seq=1 run=47831683254 workflow=Factory intake at=2026-12-07T13:37:20.439Z -->
+Left out: a button or any other change to the page in `public/`. The issue asks only for the function. A UI control would be a separate issue if wanted.
+
+<!-- factory-record seq=3 run=47841200605 workflow=Factory intake at=2026-12-07T14:27:09.681Z -->
