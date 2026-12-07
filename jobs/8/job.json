@@ -2,9 +2,9 @@
   "issue": 8,
   "title": "Show a history panel",
   "slug": "add-history-panel",
-  "stage": "spec",
-  "seq": 2,
-  "round": 0,
+  "stage": "build",
+  "seq": 3,
+  "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
   "risk": "medium",
@@ -20,9 +20,9 @@
   "pr": null,
   "active_runs": [
     {
-      "workflow": "factory-spec.lock.yml",
-      "run_id": 47838543168,
-      "dispatched_at": "2026-12-07T14:09:27.198Z",
+      "workflow": "factory-build.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T14:14:35.685Z",
       "attempt": 1
     }
   ],
@@ -32,7 +32,7 @@
   "comment_cursor": 0,
   "status_comment_id": 7484486001,
   "created_at": "2026-12-07T14:04:42.037Z",
-  "updated_at": "2026-12-07T14:09:27.198Z",
+  "updated_at": "2026-12-07T14:14:35.685Z",
   "history": [
     {
       "at": "2026-12-07T14:04:42.037Z",
@@ -43,6 +43,11 @@
       "at": "2026-12-07T14:09:27.198Z",
       "from": "intake",
       "to": "spec"
+    },
+    {
+      "at": "2026-12-07T14:14:35.685Z",
+      "from": "spec",
+      "to": "build"
     }
   ]
 }
