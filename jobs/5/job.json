@@ -2,8 +2,8 @@
   "issue": 5,
   "title": "Make the calculator better",
   "slug": null,
-  "stage": "intake",
-  "seq": 1,
+  "stage": "needs-info",
+  "seq": 2,
   "round": 0,
   "budget_start": 1,
   "max_rounds": 3,
@@ -12,26 +12,25 @@
   "reviewers": [],
   "branch": null,
   "pr": null,
-  "active_runs": [
-    {
-      "workflow": "factory-intake.lock.yml",
-      "run_id": 47831683254,
-      "dispatched_at": "2026-12-07T13:32:25.183Z",
-      "attempt": 1
-    }
-  ],
+  "active_runs": [],
   "blocked": null,
-  "reason": null,
+  "reason": "waiting for the author",
   "feedback_count": 0,
   "comment_cursor": 0,
   "status_comment_id": 7483639856,
   "created_at": "2026-12-07T13:32:25.183Z",
-  "updated_at": "2026-12-07T13:32:25.183Z",
+  "updated_at": "2026-12-07T13:37:30.189Z",
   "history": [
     {
       "at": "2026-12-07T13:32:25.183Z",
       "from": null,
       "to": "intake"
+    },
+    {
+      "at": "2026-12-07T13:37:30.189Z",
+      "from": "intake",
+      "to": "needs-info",
+      "reason": "waiting for the author"
     }
   ]
 }
