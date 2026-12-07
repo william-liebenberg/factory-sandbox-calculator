@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
-  add, cos, divide, functions, ln, log, multiply, operations, power, sin, sqrt, subtract, tan,
+  add, cos, divide, functions, ln, log, multiply, operations, percent, power, sin, sqrt, subtract, tan,
 } from "../src/calculator.js";
 
 test("add", () => {
@@ -31,6 +31,17 @@ test("divide", () => {
   assert.equal(divide(9, 3), 3);
   assert.equal(divide(1, 3), 0.333333333333);
   assert.throws(() => divide(1, 0), RangeError);
+});
+
+test("percent", () => {
+  assert.equal(percent(25, 200), 12.5);
+  assert.equal(percent(50, 50), 100);
+  assert.equal(percent(0, 5), 0);
+  assert.equal(percent(-1, 4), -25);
+  assert.equal(percent(0.3, 3), 10);
+  assert.equal(percent(1, 3), 33.3333333333);
+  assert.throws(() => percent(1, 0), RangeError);
+  assert.throws(() => percent(0, 0), RangeError);
 });
 
 test("every operation has a symbol", () => {

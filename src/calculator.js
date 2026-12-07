@@ -23,6 +23,11 @@ export function divide(a, b) {
   return round(a / b);
 }
 
+export function percent(part, whole) {
+  if (whole === 0) throw new RangeError("Cannot take a percentage of zero");
+  return round((part / whole) * 100);
+}
+
 export function power(a, b) {
   const result = a ** b;
   if (!Number.isFinite(result)) throw new RangeError("Result is not a finite number");
