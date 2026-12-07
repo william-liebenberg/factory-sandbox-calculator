@@ -15,7 +15,7 @@
   "active_runs": [
     {
       "workflow": "factory-intake.lock.yml",
-      "run_id": null,
+      "run_id": 47840533458,
       "dispatched_at": "2026-12-07T14:19:26.870Z",
       "attempt": 1
     }
