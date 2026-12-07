@@ -21,7 +21,7 @@
   "active_runs": [
     {
       "workflow": "factory-merge.yml",
-      "run_id": null,
+      "run_id": 47849236723,
       "dispatched_at": "2026-12-07T15:03:02.497Z",
       "attempt": 1
     }
