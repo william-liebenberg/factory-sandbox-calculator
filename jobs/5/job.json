@@ -2,8 +2,8 @@
   "issue": 5,
   "title": "Make the calculator better",
   "slug": "add-percent-function",
-  "stage": "build",
-  "seq": 5,
+  "stage": "gate",
+  "seq": 6,
   "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
@@ -13,12 +13,12 @@
     "code-quick"
   ],
   "branch": "factory/5-add-percent-function",
-  "pr": null,
+  "pr": 14,
   "active_runs": [
     {
-      "workflow": "factory-build.lock.yml",
-      "run_id": 47843085611,
-      "dispatched_at": "2026-12-07T14:32:12.792Z",
+      "workflow": "factory-gate.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T14:38:54.085Z",
       "attempt": 1
     }
   ],
@@ -28,7 +28,7 @@
   "comment_cursor": 7484784022,
   "status_comment_id": 7483639856,
   "created_at": "2026-12-07T13:32:25.183Z",
-  "updated_at": "2026-12-07T14:32:12.792Z",
+  "updated_at": "2026-12-07T14:38:54.085Z",
   "history": [
     {
       "at": "2026-12-07T13:32:25.183Z",
@@ -56,6 +56,11 @@
       "at": "2026-12-07T14:32:12.792Z",
       "from": "spec",
       "to": "build"
+    },
+    {
+      "at": "2026-12-07T14:38:54.085Z",
+      "from": "build",
+      "to": "gate"
     }
   ]
 }
