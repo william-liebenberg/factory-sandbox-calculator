@@ -21,7 +21,7 @@
   "active_runs": [
     {
       "workflow": "factory-spec.lock.yml",
-      "run_id": null,
+      "run_id": 47833479794,
       "dispatched_at": "2026-12-07T13:42:18.982Z",
       "attempt": 1
     }
