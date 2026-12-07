@@ -14,5 +14,6 @@ export function createHistory(limit = 10) {
 }
 
 export function formatEntry({ a, op, b, result }) {
+  if (b === undefined) return `${op}(${a}) = ${result}`;
   return `${a} ${op} ${b} = ${result}`;
 }

@@ -11,8 +11,16 @@
     <h1>Calculator</h1>
     <form id="calculator">
       <input id="a" type="number" step="any" required aria-label="First number">
-      <select id="operator" aria-label="Operation"></select>
+      <select id="operator" aria-label="Operation">
+        <optgroup id="binary" label="Two numbers"></optgroup>
+        <optgroup id="unary" label="First number only"></optgroup>
+      </select>
       <input id="b" type="number" step="any" required aria-label="Second number">
+      <fieldset id="unit">
+        <legend>Angle unit</legend>
+        <label><input type="radio" name="unit" value="deg" checked> Degrees</label>
+        <label><input type="radio" name="unit" value="rad"> Radians</label>
+      </fieldset>
       <button type="submit">=</button>
     </form>
     <output id="result" aria-live="polite"></output>

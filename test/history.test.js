@@ -42,3 +42,7 @@ test("entries returns a copy", () => {
   history.entries().push({ a: 2 });
   assert.equal(history.entries().length, 1);
 });
+
+test("formatEntry shows a one-number function as op(a)", () => {
+  assert.equal(formatEntry({ a: 9, op: "√", result: "3" }), "√(9) = 3");
+});
