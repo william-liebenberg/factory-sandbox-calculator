@@ -1,0 +1,140 @@
+$ npm run lint
+
+> factory-sandbox-calculator@1.0.0 lint
+> node --check server.js && node --check src/calculator.js && node --check public/app.js
+
+$ npm test
+
+> factory-sandbox-calculator@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: add
+ok 1 - add
+  ---
+  duration_ms: 0.795543
+  type: 'test'
+  ...
+# Subtest: subtract
+ok 2 - subtract
+  ---
+  duration_ms: 0.849614
+  type: 'test'
+  ...
+# Subtest: multiply
+ok 3 - multiply
+  ---
+  duration_ms: 0.121983
+  type: 'test'
+  ...
+# Subtest: divide
+ok 4 - divide
+  ---
+  duration_ms: 0.314912
+  type: 'test'
+  ...
+# Subtest: every operation has a symbol
+ok 5 - every operation has a symbol
+  ---
+  duration_ms: 0.611206
+  type: 'test'
+  ...
+# Subtest: sin
+ok 6 - sin
+  ---
+  duration_ms: 0.159839
+  type: 'test'
+  ...
+# Subtest: cos
+ok 7 - cos
+  ---
+  duration_ms: 0.166209
+  type: 'test'
+  ...
+# Subtest: tan
+ok 8 - tan
+  ---
+  duration_ms: 0.158307
+  type: 'test'
+  ...
+# Subtest: log and ln
+ok 9 - log and ln
+  ---
+  duration_ms: 0.340561
+  type: 'test'
+  ...
+# Subtest: sqrt
+ok 10 - sqrt
+  ---
+  duration_ms: 0.328953
+  type: 'test'
+  ...
+# Subtest: power
+ok 11 - power
+  ---
+  duration_ms: 0.235884
+  type: 'test'
+  ...
+# Subtest: every function has a name
+ok 12 - every function has a name
+  ---
+  duration_ms: 0.094632
+  type: 'test'
+  ...
+# Subtest: formatEntry formats a success
+ok 13 - formatEntry formats a success
+  ---
+  duration_ms: 1.082294
+  type: 'test'
+  ...
+# Subtest: formatEntry formats an error
+ok 14 - formatEntry formats an error
+  ---
+  duration_ms: 0.148813
+  type: 'test'
+  ...
+# Subtest: empty history gives []
+ok 15 - empty history gives []
+  ---
+  duration_ms: 0.648102
+  type: 'test'
+  ...
+# Subtest: entries are newest first
+ok 16 - entries are newest first
+  ---
+  duration_ms: 0.321562
+  type: 'test'
+  ...
+# Subtest: default limit of 10 drops the oldest
+ok 17 - default limit of 10 drops the oldest
+  ---
+  duration_ms: 0.187372
+  type: 'test'
+  ...
+# Subtest: a custom limit is honoured
+ok 18 - a custom limit is honoured
+  ---
+  duration_ms: 0.21287
+  type: 'test'
+  ...
+# Subtest: entries returns a copy
+ok 19 - entries returns a copy
+  ---
+  duration_ms: 0.21996
+  type: 'test'
+  ...
+# Subtest: formatEntry shows a one-number function as op(a)
+ok 20 - formatEntry shows a one-number function as op(a)
+  ---
+  duration_ms: 0.181032
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 93.299494
