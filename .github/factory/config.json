@@ -14,5 +14,5 @@
     "surface:ui": ["ux", "ui"],
     "surface:security": ["security"]
   },
-  "protected_paths": [".github/**", "package.json"]
+  "protected_paths": [".github/**"]
 }
