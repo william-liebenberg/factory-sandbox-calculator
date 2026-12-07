@@ -2,8 +2,8 @@
   "issue": 3,
   "title": "Add a subtract function",
   "slug": "add-subtract-function",
-  "stage": "gate",
-  "seq": 4,
+  "stage": "review",
+  "seq": 5,
   "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
@@ -16,10 +16,11 @@
   "pr": 10,
   "active_runs": [
     {
-      "workflow": "factory-gate.yml",
-      "run_id": 47832367686,
-      "dispatched_at": "2026-12-07T13:36:08.398Z",
-      "attempt": 1
+      "workflow": "factory-review-code-quick.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T13:36:59.930Z",
+      "attempt": 1,
+      "lens": "code-quick"
     }
   ],
   "blocked": null,
@@ -28,7 +29,7 @@
   "comment_cursor": 0,
   "status_comment_id": 7483329103,
   "created_at": "2026-12-07T13:20:46.258Z",
-  "updated_at": "2026-12-07T13:36:08.398Z",
+  "updated_at": "2026-12-07T13:36:59.930Z",
   "history": [
     {
       "at": "2026-12-07T13:20:46.258Z",
@@ -49,6 +50,11 @@
       "at": "2026-12-07T13:36:08.398Z",
       "from": "build",
       "to": "gate"
+    },
+    {
+      "at": "2026-12-07T13:36:59.930Z",
+      "from": "gate",
+      "to": "review"
     }
   ]
 }
