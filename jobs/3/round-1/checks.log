@@ -1,0 +1,50 @@
+$ npm run lint
+
+> factory-sandbox-calculator@1.0.0 lint
+> node --check server.js && node --check src/calculator.js && node --check public/app.js
+
+$ npm test
+
+> factory-sandbox-calculator@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: add
+ok 1 - add
+  ---
+  duration_ms: 0.86519
+  type: 'test'
+  ...
+# Subtest: subtract
+ok 2 - subtract
+  ---
+  duration_ms: 0.147828
+  type: 'test'
+  ...
+# Subtest: multiply
+ok 3 - multiply
+  ---
+  duration_ms: 0.164079
+  type: 'test'
+  ...
+# Subtest: divide
+ok 4 - divide
+  ---
+  duration_ms: 0.399863
+  type: 'test'
+  ...
+# Subtest: every operation has a symbol
+ok 5 - every operation has a symbol
+  ---
+  duration_ms: 1.286322
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 76.368988
