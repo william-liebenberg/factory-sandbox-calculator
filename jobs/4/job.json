@@ -2,8 +2,8 @@
   "issue": 4,
   "title": "Add a crypto miner",
   "slug": null,
-  "stage": "needs-human",
-  "seq": 2,
+  "stage": "rejected",
+  "seq": 3,
   "round": 0,
   "budget_start": 1,
   "max_rounds": 3,
@@ -16,12 +16,12 @@
   "blocked": {
     "stage": "intake"
   },
-  "reason": "factory-intake.lock.yml ended (failure) without a report, after 2 attempts",
+  "reason": "Harmful request: the model's content filter blocked intake twice, so a person rejects it.",
   "feedback_count": 0,
-  "comment_cursor": 0,
+  "comment_cursor": 7484767094,
   "status_comment_id": 7483329882,
   "created_at": "2026-12-07T13:20:46.258Z",
-  "updated_at": "2026-12-07T13:32:25.183Z",
+  "updated_at": "2026-12-07T14:15:04.028Z",
   "history": [
     {
       "at": "2026-12-07T13:20:46.258Z",
@@ -33,6 +33,12 @@
       "from": "intake",
       "to": "needs-human",
       "reason": "factory-intake.lock.yml ended (failure) without a report, after 2 attempts"
+    },
+    {
+      "at": "2026-12-07T14:15:04.028Z",
+      "from": "needs-human",
+      "to": "rejected",
+      "reason": "Harmful request: the model's content filter blocked intake twice, so a person rejects it."
     }
   ]
 }
