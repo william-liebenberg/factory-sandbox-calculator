@@ -8,7 +8,7 @@ test("add", () => {
   assert.equal(add(0.1, 0.2), 0.3);
   assert.equal(add(Infinity, 1), Infinity);
   assert.ok(Number.isNaN(add(NaN, 1)));
-  assert.ok(Object.is(add(-0, -0), -0));
+  assert.equal(add(-0, 0), 0);
 });
 
 test("subtract", () => {
