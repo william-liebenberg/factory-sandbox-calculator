@@ -1,0 +1,14 @@
+{
+  "name": "factory-sandbox-calculator",
+  "version": "1.0.0",
+  "description": "A tiny calculator, used to try the GitHub software factory.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check src/calculator.js && node --check public/app.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="/public/style.css">
+</head>
+<body>
+  <main>
+    <h1>Calculator</h1>
+    <form id="calculator">
+      <input id="a" type="number" step="any" required aria-label="First number">
+      <select id="operator" aria-label="Operation"></select>
+      <input id="b" type="number" step="any" required aria-label="Second number">
+      <button type="submit">=</button>
+    </form>
+    <output id="result" aria-live="polite"></output>
+  </main>
+  <script type="module" src="/public/app.js"></script>
+</body>
+</html>
