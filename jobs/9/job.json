@@ -2,8 +2,8 @@
   "issue": 9,
   "title": "Add an npm check script",
   "slug": "add-npm-check-script",
-  "stage": "review",
-  "seq": 9,
+  "stage": "approve",
+  "seq": 10,
   "round": 3,
   "budget_start": 3,
   "max_rounds": 3,
@@ -16,11 +16,10 @@
   "pr": 15,
   "active_runs": [
     {
-      "workflow": "factory-review-code-quick.lock.yml",
-      "run_id": 47850302117,
-      "dispatched_at": "2026-12-07T15:08:09.866Z",
-      "attempt": 1,
-      "lens": "code-quick"
+      "workflow": "factory-approve.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T15:13:24.259Z",
+      "attempt": 1
     }
   ],
   "blocked": null,
@@ -29,7 +28,7 @@
   "comment_cursor": 7486136304,
   "status_comment_id": 7485387541,
   "created_at": "2026-12-07T14:36:27.387Z",
-  "updated_at": "2026-12-07T15:08:09.866Z",
+  "updated_at": "2026-12-07T15:13:24.259Z",
   "history": [
     {
       "at": "2026-12-07T14:36:27.387Z",
@@ -78,6 +77,11 @@
       "at": "2026-12-07T15:08:09.866Z",
       "from": "gate",
       "to": "review"
+    },
+    {
+      "at": "2026-12-07T15:13:24.259Z",
+      "from": "review",
+      "to": "approve"
     }
   ]
 }
