@@ -6,7 +6,7 @@
   "merge_method": "squash",
   "state_branch": "factory-state",
   "stage_timeout_minutes": 120,
-  "auto_merge": { "low": true, "medium": true, "high": false },
+  "auto_merge": { "low": true, "medium": false, "high": false },
   "reviewers": {
     "low": ["code-quick"],
     "medium": ["code"],
