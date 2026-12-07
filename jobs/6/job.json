@@ -2,8 +2,8 @@
   "issue": 6,
   "title": "Turn it into a scientific calculator",
   "slug": "add-scientific-functions",
-  "stage": "needs-human",
-  "seq": 7,
+  "stage": "merged",
+  "seq": 8,
   "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
@@ -22,12 +22,12 @@
   "blocked": {
     "stage": "approve"
   },
-  "reason": "approved; auto_merge is off for medium risk, so a person merges the pull request",
+  "reason": "pull request merged",
   "feedback_count": 0,
   "comment_cursor": 0,
   "status_comment_id": 7483772785,
   "created_at": "2026-12-07T13:37:30.189Z",
-  "updated_at": "2026-12-07T14:04:42.037Z",
+  "updated_at": "2026-12-07T14:21:29.976Z",
   "history": [
     {
       "at": "2026-12-07T13:37:30.189Z",
@@ -64,6 +64,12 @@
       "from": "approve",
       "to": "needs-human",
       "reason": "approved; auto_merge is off for medium risk, so a person merges the pull request"
+    },
+    {
+      "at": "2026-12-07T14:21:29.976Z",
+      "from": "needs-human",
+      "to": "merged",
+      "reason": "pull request merged"
     }
   ]
 }
