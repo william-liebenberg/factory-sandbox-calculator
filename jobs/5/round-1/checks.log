@@ -1,0 +1,98 @@
+$ npm run lint
+
+> factory-sandbox-calculator@1.0.0 lint
+> node --check server.js && node --check src/calculator.js && node --check public/app.js
+
+$ npm test
+
+> factory-sandbox-calculator@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: add
+ok 1 - add
+  ---
+  duration_ms: 0.810987
+  type: 'test'
+  ...
+# Subtest: subtract
+ok 2 - subtract
+  ---
+  duration_ms: 0.179119
+  type: 'test'
+  ...
+# Subtest: multiply
+ok 3 - multiply
+  ---
+  duration_ms: 0.107261
+  type: 'test'
+  ...
+# Subtest: divide
+ok 4 - divide
+  ---
+  duration_ms: 0.318848
+  type: 'test'
+  ...
+# Subtest: percent
+ok 5 - percent
+  ---
+  duration_ms: 0.216815
+  type: 'test'
+  ...
+# Subtest: every operation has a symbol
+ok 6 - every operation has a symbol
+  ---
+  duration_ms: 0.536405
+  type: 'test'
+  ...
+# Subtest: sin
+ok 7 - sin
+  ---
+  duration_ms: 0.215493
+  type: 'test'
+  ...
+# Subtest: cos
+ok 8 - cos
+  ---
+  duration_ms: 0.123195
+  type: 'test'
+  ...
+# Subtest: tan
+ok 9 - tan
+  ---
+  duration_ms: 0.330026
+  type: 'test'
+  ...
+# Subtest: log and ln
+ok 10 - log and ln
+  ---
+  duration_ms: 0.376765
+  type: 'test'
+  ...
+# Subtest: sqrt
+ok 11 - sqrt
+  ---
+  duration_ms: 0.173741
+  type: 'test'
+  ...
+# Subtest: power
+ok 12 - power
+  ---
+  duration_ms: 0.186209
+  type: 'test'
+  ...
+# Subtest: every function has a name
+ok 13 - every function has a name
+  ---
+  duration_ms: 0.077236
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 62.078514
