@@ -2,8 +2,8 @@
   "issue": 7,
   "title": "Round results to 12 significant digits",
   "slug": "round-results-12-digits",
-  "stage": "needs-human",
-  "seq": 7,
+  "stage": "approve",
+  "seq": 8,
   "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
@@ -14,16 +14,21 @@
   ],
   "branch": "factory/7-round-results-12-digits",
   "pr": 12,
-  "active_runs": [],
-  "blocked": {
-    "stage": "approve"
-  },
-  "reason": "approved; auto_merge is off for medium risk, so a person merges the pull request",
+  "active_runs": [
+    {
+      "workflow": "factory-approve.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T14:20:51.780Z",
+      "attempt": 1
+    }
+  ],
+  "blocked": null,
+  "reason": "retry by @william-liebenberg",
   "feedback_count": 0,
-  "comment_cursor": 0,
+  "comment_cursor": 7484938215,
   "status_comment_id": 7484042635,
   "created_at": "2026-12-07T13:47:56.394Z",
-  "updated_at": "2026-12-07T14:19:26.870Z",
+  "updated_at": "2026-12-07T14:20:51.780Z",
   "history": [
     {
       "at": "2026-12-07T13:47:56.394Z",
@@ -60,6 +65,12 @@
       "from": "approve",
       "to": "needs-human",
       "reason": "approved; auto_merge is off for medium risk, so a person merges the pull request"
+    },
+    {
+      "at": "2026-12-07T14:20:51.780Z",
+      "from": "needs-human",
+      "to": "approve",
+      "reason": "retry by @william-liebenberg"
     }
   ]
 }
