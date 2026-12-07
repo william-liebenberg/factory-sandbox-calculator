@@ -2,8 +2,8 @@
   "issue": 9,
   "title": "Add an npm check script",
   "slug": "add-npm-check-script",
-  "stage": "build",
-  "seq": 7,
+  "stage": "gate",
+  "seq": 8,
   "round": 3,
   "budget_start": 3,
   "max_rounds": 3,
@@ -16,19 +16,19 @@
   "pr": 15,
   "active_runs": [
     {
-      "workflow": "factory-build.lock.yml",
-      "run_id": 47849145674,
-      "dispatched_at": "2026-12-07T15:02:35.656Z",
+      "workflow": "factory-gate.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T15:07:27.409Z",
       "attempt": 1
     }
   ],
   "blocked": null,
-  "reason": "feedback 1 from @william-liebenberg",
+  "reason": null,
   "feedback_count": 1,
   "comment_cursor": 7486136304,
   "status_comment_id": 7485387541,
   "created_at": "2026-12-07T14:36:27.387Z",
-  "updated_at": "2026-12-07T15:02:35.656Z",
+  "updated_at": "2026-12-07T15:07:27.409Z",
   "history": [
     {
       "at": "2026-12-07T14:36:27.387Z",
@@ -67,6 +67,11 @@
       "from": "needs-human",
       "to": "build",
       "reason": "feedback 1 from @william-liebenberg"
+    },
+    {
+      "at": "2026-12-07T15:07:27.409Z",
+      "from": "build",
+      "to": "gate"
     }
   ]
 }
