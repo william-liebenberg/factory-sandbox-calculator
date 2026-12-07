@@ -2,8 +2,8 @@
   "issue": 5,
   "title": "Make the calculator better",
   "slug": "add-percent-function",
-  "stage": "merging",
-  "seq": 9,
+  "stage": "merged",
+  "seq": 10,
   "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
@@ -14,21 +14,14 @@
   ],
   "branch": "factory/5-add-percent-function",
   "pr": 14,
-  "active_runs": [
-    {
-      "workflow": "factory-merge.yml",
-      "run_id": 47846505602,
-      "dispatched_at": "2026-12-07T14:49:26.474Z",
-      "attempt": 1
-    }
-  ],
+  "active_runs": [],
   "blocked": null,
-  "reason": null,
+  "reason": "pull request merged",
   "feedback_count": 0,
   "comment_cursor": 7484784022,
   "status_comment_id": 7483639856,
   "created_at": "2026-12-07T13:32:25.183Z",
-  "updated_at": "2026-12-07T14:49:26.474Z",
+  "updated_at": "2026-12-07T14:50:45.436Z",
   "history": [
     {
       "at": "2026-12-07T13:32:25.183Z",
@@ -76,6 +69,12 @@
       "at": "2026-12-07T14:49:26.474Z",
       "from": "approve",
       "to": "merging"
+    },
+    {
+      "at": "2026-12-07T14:50:45.436Z",
+      "from": "merging",
+      "to": "merged",
+      "reason": "pull request merged"
     }
   ]
 }
