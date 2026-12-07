@@ -17,7 +17,7 @@
   "active_runs": [
     {
       "workflow": "factory-review-code-quick.lock.yml",
-      "run_id": null,
+      "run_id": 47832521740,
       "dispatched_at": "2026-12-07T13:36:59.930Z",
       "attempt": 1,
       "lens": "code-quick"
