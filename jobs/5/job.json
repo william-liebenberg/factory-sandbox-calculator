@@ -17,7 +17,7 @@
   "active_runs": [
     {
       "workflow": "factory-gate.yml",
-      "run_id": null,
+      "run_id": 47844415260,
       "dispatched_at": "2026-12-07T14:38:54.085Z",
       "attempt": 1
     }
