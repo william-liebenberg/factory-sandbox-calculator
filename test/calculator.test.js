@@ -1,10 +1,16 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { add, divide, multiply, operations } from "../src/calculator.js";
+import { add, divide, multiply, operations, subtract } from "../src/calculator.js";
 
 test("add", () => {
   assert.equal(add(2, 3), 5);
   assert.equal(add(-2, 0.5), -1.5);
+});
+
+test("subtract", () => {
+  assert.equal(subtract(5, 3), 2);
+  assert.equal(subtract(3, 5), -2);
+  assert.equal(subtract(0.5, 2), -1.5);
 });
 
 test("multiply", () => {
