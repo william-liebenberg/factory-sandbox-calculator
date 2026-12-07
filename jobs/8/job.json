@@ -2,8 +2,8 @@
   "issue": 8,
   "title": "Show a history panel",
   "slug": "add-history-panel",
-  "stage": "review",
-  "seq": 12,
+  "stage": "approve",
+  "seq": 13,
   "round": 4,
   "budget_start": 4,
   "max_rounds": 3,
@@ -20,25 +20,10 @@
   "pr": 13,
   "active_runs": [
     {
-      "workflow": "factory-review-code.lock.yml",
-      "run_id": 47846614280,
-      "dispatched_at": "2026-12-07T14:49:59.673Z",
-      "attempt": 1,
-      "lens": "code"
-    },
-    {
-      "workflow": "factory-review-ux.lock.yml",
-      "run_id": 47846619203,
-      "dispatched_at": "2026-12-07T14:49:59.673Z",
-      "attempt": 1,
-      "lens": "ux"
-    },
-    {
-      "workflow": "factory-review-ui.lock.yml",
-      "run_id": 47846623202,
-      "dispatched_at": "2026-12-07T14:49:59.673Z",
-      "attempt": 1,
-      "lens": "ui"
+      "workflow": "factory-approve.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T14:57:56.915Z",
+      "attempt": 1
     }
   ],
   "blocked": null,
@@ -47,7 +32,7 @@
   "comment_cursor": 7485602436,
   "status_comment_id": 7484486001,
   "created_at": "2026-12-07T14:04:42.037Z",
-  "updated_at": "2026-12-07T14:49:59.673Z",
+  "updated_at": "2026-12-07T14:57:56.915Z",
   "history": [
     {
       "at": "2026-12-07T14:04:42.037Z",
@@ -112,6 +97,11 @@
       "at": "2026-12-07T14:49:59.673Z",
       "from": "gate",
       "to": "review"
+    },
+    {
+      "at": "2026-12-07T14:57:56.915Z",
+      "from": "review",
+      "to": "approve"
     }
   ]
 }
