@@ -15,7 +15,7 @@
   "active_runs": [
     {
       "workflow": "factory-intake.lock.yml",
-      "run_id": null,
+      "run_id": 47832617794,
       "dispatched_at": "2026-12-07T13:37:30.189Z",
       "attempt": 1
     }
@@ -24,7 +24,7 @@
   "reason": null,
   "feedback_count": 0,
   "comment_cursor": 0,
-  "status_comment_id": null,
+  "status_comment_id": 7483772785,
   "created_at": "2026-12-07T13:37:30.189Z",
   "updated_at": "2026-12-07T13:37:30.189Z",
   "history": [
