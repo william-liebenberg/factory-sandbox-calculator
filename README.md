@@ -5,4 +5,6 @@ A tiny calculator used to try the [GitHub software factory](https://github.com/w
 - `npm start` serves it on http://localhost:3000.
 - `npm test` runs the tests; `npm run lint` checks the syntax.
 
+It also has scientific functions: sin, cos, tan (degrees or radians), log, ln, √ and x^y.
+
 No dependencies; Node.js 20 or newer.
