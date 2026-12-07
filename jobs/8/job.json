@@ -2,10 +2,10 @@
   "issue": 8,
   "title": "Show a history panel",
   "slug": "add-history-panel",
-  "stage": "needs-human",
-  "seq": 9,
-  "round": 3,
-  "budget_start": 1,
+  "stage": "build",
+  "seq": 10,
+  "round": 4,
+  "budget_start": 4,
   "max_rounds": 3,
   "risk": "medium",
   "surfaces": [
@@ -18,16 +18,21 @@
   ],
   "branch": "factory/8-add-history-panel",
   "pr": 13,
-  "active_runs": [],
-  "blocked": {
-    "stage": "build"
-  },
-  "reason": "the gate failed; no rounds left (round 3 of 3)",
-  "feedback_count": 0,
-  "comment_cursor": 0,
+  "active_runs": [
+    {
+      "workflow": "factory-build.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T14:44:08.506Z",
+      "attempt": 1
+    }
+  ],
+  "blocked": null,
+  "reason": "feedback 1 from @william-liebenberg",
+  "feedback_count": 1,
+  "comment_cursor": 7485602436,
   "status_comment_id": 7484486001,
   "created_at": "2026-12-07T14:04:42.037Z",
-  "updated_at": "2026-12-07T14:36:27.387Z",
+  "updated_at": "2026-12-07T14:44:08.506Z",
   "history": [
     {
       "at": "2026-12-07T14:04:42.037Z",
@@ -76,6 +81,12 @@
       "from": "gate",
       "to": "needs-human",
       "reason": "the gate failed; no rounds left (round 3 of 3)"
+    },
+    {
+      "at": "2026-12-07T14:44:08.506Z",
+      "from": "needs-human",
+      "to": "build",
+      "reason": "feedback 1 from @william-liebenberg"
     }
   ]
 }

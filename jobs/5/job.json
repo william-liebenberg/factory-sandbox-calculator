@@ -2,8 +2,8 @@
   "issue": 5,
   "title": "Make the calculator better",
   "slug": "add-percent-function",
-  "stage": "review",
-  "seq": 7,
+  "stage": "approve",
+  "seq": 8,
   "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
@@ -16,11 +16,10 @@
   "pr": 14,
   "active_runs": [
     {
-      "workflow": "factory-review-code-quick.lock.yml",
-      "run_id": 47844555063,
-      "dispatched_at": "2026-12-07T14:39:38.544Z",
-      "attempt": 1,
-      "lens": "code-quick"
+      "workflow": "factory-approve.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T14:44:08.506Z",
+      "attempt": 1
     }
   ],
   "blocked": null,
@@ -29,7 +28,7 @@
   "comment_cursor": 7484784022,
   "status_comment_id": 7483639856,
   "created_at": "2026-12-07T13:32:25.183Z",
-  "updated_at": "2026-12-07T14:39:38.544Z",
+  "updated_at": "2026-12-07T14:44:08.506Z",
   "history": [
     {
       "at": "2026-12-07T13:32:25.183Z",
@@ -67,6 +66,11 @@
       "at": "2026-12-07T14:39:38.544Z",
       "from": "gate",
       "to": "review"
+    },
+    {
+      "at": "2026-12-07T14:44:08.506Z",
+      "from": "review",
+      "to": "approve"
     }
   ]
 }
