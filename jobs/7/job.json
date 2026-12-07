@@ -1,22 +1,24 @@
 {
   "issue": 7,
   "title": "Round results to 12 significant digits",
-  "slug": null,
-  "stage": "intake",
-  "seq": 1,
+  "slug": "round-results-12-digits",
+  "stage": "spec",
+  "seq": 2,
   "round": 0,
   "budget_start": 1,
   "max_rounds": 3,
-  "risk": null,
+  "risk": "medium",
   "surfaces": [],
-  "reviewers": [],
-  "branch": null,
+  "reviewers": [
+    "code"
+  ],
+  "branch": "factory/7-round-results-12-digits",
   "pr": null,
   "active_runs": [
     {
-      "workflow": "factory-intake.lock.yml",
-      "run_id": 47834527403,
-      "dispatched_at": "2026-12-07T13:47:56.394Z",
+      "workflow": "factory-spec.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T13:52:39.755Z",
       "attempt": 1
     }
   ],
@@ -26,12 +28,17 @@
   "comment_cursor": 0,
   "status_comment_id": 7484042635,
   "created_at": "2026-12-07T13:47:56.394Z",
-  "updated_at": "2026-12-07T13:47:56.394Z",
+  "updated_at": "2026-12-07T13:52:39.755Z",
   "history": [
     {
       "at": "2026-12-07T13:47:56.394Z",
       "from": null,
       "to": "intake"
+    },
+    {
+      "at": "2026-12-07T13:52:39.755Z",
+      "from": "intake",
+      "to": "spec"
     }
   ]
 }
