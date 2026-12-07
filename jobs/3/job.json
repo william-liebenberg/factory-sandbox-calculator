@@ -2,8 +2,8 @@
   "issue": 3,
   "title": "Add a subtract function",
   "slug": "add-subtract-function",
-  "stage": "merging",
-  "seq": 7,
+  "stage": "merged",
+  "seq": 8,
   "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
@@ -14,21 +14,14 @@
   ],
   "branch": "factory/3-add-subtract-function",
   "pr": 10,
-  "active_runs": [
-    {
-      "workflow": "factory-merge.yml",
-      "run_id": 47834269077,
-      "dispatched_at": "2026-12-07T13:46:35.135Z",
-      "attempt": 1
-    }
-  ],
+  "active_runs": [],
   "blocked": null,
-  "reason": null,
+  "reason": "pull request merged",
   "feedback_count": 0,
   "comment_cursor": 0,
   "status_comment_id": 7483329103,
   "created_at": "2026-12-07T13:20:46.258Z",
-  "updated_at": "2026-12-07T13:46:35.135Z",
+  "updated_at": "2026-12-07T13:47:56.394Z",
   "history": [
     {
       "at": "2026-12-07T13:20:46.258Z",
@@ -64,6 +57,12 @@
       "at": "2026-12-07T13:46:35.135Z",
       "from": "approve",
       "to": "merging"
+    },
+    {
+      "at": "2026-12-07T13:47:56.394Z",
+      "from": "merging",
+      "to": "merged",
+      "reason": "pull request merged"
     }
   ]
 }
