@@ -1,22 +1,24 @@
 {
   "issue": 9,
   "title": "Add an npm check script",
-  "slug": null,
-  "stage": "intake",
-  "seq": 1,
+  "slug": "add-npm-check-script",
+  "stage": "spec",
+  "seq": 2,
   "round": 0,
   "budget_start": 1,
   "max_rounds": 3,
-  "risk": null,
+  "risk": "low",
   "surfaces": [],
-  "reviewers": [],
-  "branch": null,
+  "reviewers": [
+    "code-quick"
+  ],
+  "branch": "factory/9-add-npm-check-script",
   "pr": null,
   "active_runs": [
     {
-      "workflow": "factory-intake.lock.yml",
-      "run_id": 47843944809,
-      "dispatched_at": "2026-12-07T14:36:27.387Z",
+      "workflow": "factory-spec.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T14:41:09.594Z",
       "attempt": 1
     }
   ],
@@ -26,12 +28,17 @@
   "comment_cursor": 0,
   "status_comment_id": 7485387541,
   "created_at": "2026-12-07T14:36:27.387Z",
-  "updated_at": "2026-12-07T14:36:27.387Z",
+  "updated_at": "2026-12-07T14:41:09.594Z",
   "history": [
     {
       "at": "2026-12-07T14:36:27.387Z",
       "from": null,
       "to": "intake"
+    },
+    {
+      "at": "2026-12-07T14:41:09.594Z",
+      "from": "intake",
+      "to": "spec"
     }
   ]
 }
