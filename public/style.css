@@ -3,3 +3,7 @@ main { padding: 2rem; border: 1px solid #ccc; border-radius: 0.5rem; }
 form { display: flex; gap: 0.5rem; }
 input { width: 6rem; }
 output { display: block; margin-top: 1rem; font-size: 1.5rem; min-height: 2rem; }
+section { margin-top: 1rem; }
+h2 { font-size: 1rem; margin: 0 0 0.5rem; }
+ol { margin: 0; padding-left: 1.5rem; font-size: 0.9rem; }
+#history-empty { margin: 0; font-size: 0.9rem; color: #666; }

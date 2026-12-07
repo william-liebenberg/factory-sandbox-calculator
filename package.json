@@ -6,7 +6,7 @@
   "private": true,
   "scripts": {
     "start": "node server.js",
-    "lint": "node --check server.js && node --check src/calculator.js && node --check public/app.js",
+    "lint": "node --check server.js && node --check src/calculator.js && node --check src/history.js && node --check public/app.js",
     "test": "node --test"
   },
   "engines": { "node": ">=20" },

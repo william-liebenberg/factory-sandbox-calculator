@@ -1,8 +1,9 @@
 ---
-name: factory-job-files
 description: Formats of the software factory's job files and stage reports (intake, spec, build, review, decision), and the rules every factory stage follows. Use it in any factory stage before writing a report, and to read a job folder.
+metadata:
+    local-path: /home/runner/work/factory-sandbox-calculator/factory-sandbox-calculator/.github/skills/factory-job-files
+name: factory-job-files
 ---
-
 # Factory job files
 
 The software factory keeps one folder per job, `jobs/<issue>/`, on the `factory-state`
