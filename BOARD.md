@@ -4,5 +4,5 @@ Written by the factory router. Each job's files are in [jobs/](jobs/); merged an
 
 | Issue | Title | Stage | Round | Risk | Reviewers | PR | Runs | Updated |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [#3](https://github.com/william-liebenberg/factory-sandbox-calculator/issues/3) | Add a subtract function | intake |  |  |  |  | [factory-intake](https://github.com/william-liebenberg/factory-sandbox-calculator/actions/runs/47829554440) | 2026-12-07T13:20:46.258Z |
-| [#4](https://github.com/william-liebenberg/factory-sandbox-calculator/issues/4) | Add a crypto miner | intake |  |  |  |  | [factory-intake](https://github.com/william-liebenberg/factory-sandbox-calculator/actions/runs/47829559475) | 2026-12-07T13:20:46.258Z |
+| [#3](https://github.com/william-liebenberg/factory-sandbox-calculator/issues/3) | Add a subtract function | spec |  | low | code-quick |  | factory-spec.lock.yml (starting) | 2026-12-07T13:25:58.803Z |
+| [#4](https://github.com/william-liebenberg/factory-sandbox-calculator/issues/4) | Add a crypto miner | intake |  |  |  |  | factory-intake.lock.yml (starting) | 2026-12-07T13:25:58.803Z |
