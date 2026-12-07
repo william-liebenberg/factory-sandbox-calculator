@@ -2,8 +2,8 @@
   "issue": 6,
   "title": "Turn it into a scientific calculator",
   "slug": "add-scientific-functions",
-  "stage": "review",
-  "seq": 5,
+  "stage": "approve",
+  "seq": 6,
   "round": 1,
   "budget_start": 1,
   "max_rounds": 3,
@@ -20,25 +20,10 @@
   "pr": 11,
   "active_runs": [
     {
-      "workflow": "factory-review-code.lock.yml",
-      "run_id": 47835618117,
-      "dispatched_at": "2026-12-07T13:53:54.788Z",
-      "attempt": 1,
-      "lens": "code"
-    },
-    {
-      "workflow": "factory-review-ux.lock.yml",
-      "run_id": 47835622732,
-      "dispatched_at": "2026-12-07T13:53:54.788Z",
-      "attempt": 1,
-      "lens": "ux"
-    },
-    {
-      "workflow": "factory-review-ui.lock.yml",
-      "run_id": 47835627332,
-      "dispatched_at": "2026-12-07T13:53:54.788Z",
-      "attempt": 1,
-      "lens": "ui"
+      "workflow": "factory-approve.lock.yml",
+      "run_id": null,
+      "dispatched_at": "2026-12-07T13:59:31.585Z",
+      "attempt": 1
     }
   ],
   "blocked": null,
@@ -47,7 +32,7 @@
   "comment_cursor": 0,
   "status_comment_id": 7483772785,
   "created_at": "2026-12-07T13:37:30.189Z",
-  "updated_at": "2026-12-07T13:53:54.788Z",
+  "updated_at": "2026-12-07T13:59:31.585Z",
   "history": [
     {
       "at": "2026-12-07T13:37:30.189Z",
@@ -73,6 +58,11 @@
       "at": "2026-12-07T13:53:54.788Z",
       "from": "gate",
       "to": "review"
+    },
+    {
+      "at": "2026-12-07T13:59:31.585Z",
+      "from": "review",
+      "to": "approve"
     }
   ]
 }
